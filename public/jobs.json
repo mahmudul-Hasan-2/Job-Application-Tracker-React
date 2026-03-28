@@ -1,0 +1,112 @@
+[
+  {
+    "id": 1,
+    "company_name": "Google",
+    "company_logo": "https://www.google.com/images/branding/googlelogo/1x/googlelogo_color_272x92dp.png",
+    "job_title": "Frontend Engineer",
+    "location": "Remote",
+    "yearly_salary": 120000,
+    "status": "interviewed",
+    "job_type": "full-time",
+    "experience_level": 1
+  },
+  {
+    "id": 2,
+    "company_name": "Amazon",
+    "company_logo": "https://upload.wikimedia.org/wikipedia/commons/a/a9/Amazon_logo.svg",
+    "job_title": "SDE I",
+    "location": "USA",
+    "yearly_salary": 115000,
+    "status": "rejected",
+    "job_type": "full-time",
+    "experience_level": 1
+  },
+  {
+    "id": 3,
+    "company_name": "Meta",
+    "company_logo": "https://upload.wikimedia.org/wikipedia/commons/0/05/Facebook_Logo_%282019%29.png",
+    "job_title": "React Developer",
+    "location": "Remote",
+    "yearly_salary": 140000,
+    "status": "interviewed",
+    "job_type": "contract",
+    "experience_level": 2
+  },
+  {
+    "id": 4,
+    "company_name": "Apple",
+    "company_logo": "https://upload.wikimedia.org/wikipedia/commons/f/fa/Apple_logo_black.svg",
+    "job_title": "UI Engineer",
+    "location": "USA",
+    "yearly_salary": 135000,
+    "status": "rejected",
+    "job_type": "full-time",
+    "experience_level": 2
+  },
+  {
+    "id": 5,
+    "company_name": "Netflix",
+    "company_logo": "https://upload.wikimedia.org/wikipedia/commons/0/08/Netflix_2015_logo.svg",
+    "job_title": "Frontend Engineer",
+    "location": "Remote",
+    "yearly_salary": 180000,
+    "status": "interviewed",
+    "job_type": "full-time",
+    "experience_level": 3
+  },
+  {
+    "id": 6,
+    "company_name": "Microsoft",
+    "company_logo": "https://upload.wikimedia.org/wikipedia/commons/4/44/Microsoft_logo.svg",
+    "job_title": "Frontend Developer",
+    "location": "USA",
+    "yearly_salary": 125000,
+    "status": "rejected",
+    "job_type": "part-time",
+    "experience_level": 1
+  },
+  {
+    "id": 7,
+    "company_name": "Tesla",
+    "company_logo": "https://upload.wikimedia.org/wikipedia/commons/b/bd/Tesla_Motors.svg",
+    "job_title": "Web Developer",
+    "location": "USA",
+    "yearly_salary": 110000,
+    "status": "interviewed",
+    "job_type": "contract",
+    "experience_level": 1
+  },
+  {
+    "id": 8,
+    "company_name": "IBM",
+    "company_logo": "https://upload.wikimedia.org/wikipedia/commons/5/51/IBM_logo.svg",
+    "job_title": "Frontend Engineer",
+    "location": "USA",
+    "yearly_salary": 110000,
+    "status": "rejected",
+    "job_type": "full-time",
+    "experience_level": 1
+  },
+  {
+    "id": 9,
+    "company_name": "Intel",
+    "company_logo": "https://i.ibb.co.com/LXyQpdJr/intel-2120.webp",
+    "job_title": "Web Developer",
+    "location": "USA",
+    "yearly_salary": 100000,
+    "status": "rejected",
+    "job_type": "internship",
+    "experience_level": 1
+  },
+  {
+    "id": 10,
+    "company_name": "Adobe",
+    "company_logo": "https://upload.wikimedia.org/wikipedia/commons/8/8d/Adobe_Corporate_Logo.png",
+    "job_title": "Frontend Engineer",
+    "location": "USA",
+    "yearly_salary": 130000,
+    "status": "rejected",
+    "job_type": "full-time",
+    "experience_level": 2
+  }
+]
